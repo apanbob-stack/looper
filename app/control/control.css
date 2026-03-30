@@ -1,0 +1,83 @@
+.controlPage {
+  min-height: 100vh;
+  padding: 1.25rem;
+  background: #050505;
+  color: #f3f3f3;
+}
+
+.controlHeader {
+  margin-bottom: 1.5rem;
+}
+
+.controlHeader h1,
+.controlHeader p,
+.controlPanel h2 {
+  margin: 0;
+}
+
+.controlHeader p {
+  margin-top: 0.5rem;
+  color: #a9a9a9;
+}
+
+.experienceButtons {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.experienceButtons button,
+.controlPanel select,
+.controlPanel input,
+.backButton {
+  width: 100%;
+  min-height: 3.25rem;
+  border: 1px solid #2d2d2d;
+  border-radius: 0.9rem;
+  background: #111;
+  color: inherit;
+  padding: 0.9rem 1rem;
+}
+
+.experienceButtons button.isActive {
+  border-color: #f3f3f3;
+  background: #1b1b1b;
+}
+
+.controlPanel {
+  margin-top: 1.25rem;
+  padding: 1rem;
+  border: 1px solid #202020;
+  border-radius: 1rem;
+  background: #0f0f0f;
+  display: grid;
+  gap: 1rem;
+}
+
+.panelHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.backButton {
+  width: auto;
+}
+
+.controlPanel label {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.controlPanel span {
+  font-size: 0.95rem;
+  color: #c7c7c7;
+}
+
+@media (min-width: 640px) {
+  .controlPage {
+    max-width: 32rem;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 3rem;
+  }
+}
